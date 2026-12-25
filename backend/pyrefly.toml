@@ -1,0 +1,8 @@
+search-path = [
+    ".",
+]
+
+site-packages-path = [
+    "../../vishing-backend2/venv/Lib/site-packages",
+    "venv/Lib/site-packages",
+]

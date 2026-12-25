@@ -1,0 +1,254 @@
+{
+    "@@locale": "tr",
+
+    "onboardingTitle1": "Canlı Koruma",
+    "onboardingDesc1": "Telefon dolandırıcılığı (Vishing) çağrılarına karşı arka planda sizi sürekli korur.",
+    
+    "onboardingTitle2": "Sistem Güvenlik Skoru",
+    "onboardingDesc2": "Güvenlik skoru, taranan temiz çağrılar ile engellenen tehditlerin oranını gösterir. Yeşil bölge güvende olduğunuzu belirtir.",
+    
+    "onboardingTitle3": "Sürekli Analiz",
+    "onboardingDesc3": "Maliyet, kredi kartı veya dolandırıcılık teşebbüsü içeren konuşmaları kelime kelime yakalar ve anında uyarır.",
+    
+    "onboardingTitle4": "Önemli Uyarılar",
+    "onboardingDesc4": "Uygulama arka planda casusluk yapmaz. Karşı tarafın sesi için telefonu HOPARLÖRE almanız şiddetle önerilir. Kesintisiz koruma için Pil Optimizasyonunu kapatın.",
+    
+    "onboardingTitle5": "İzinler Gerekli",
+    "onboardingDesc5": "Sizi koruyabilmemiz için Mikrofon, Telefon ve Bildirim izinlerine ihtiyacımız var. Verileriniz tamamen cihazınızda kalır.",
+
+    "onboardingNext": "İleri",
+    "onboardingStart": "İzin Ver & Başla",
+    "onboardingPermRequired": "Erişilebilirlik İzni Gerekli",
+    "onboardingPermDesc": "Karşı tarafın sesini de analiz edebilmek için uygulamanın Android Erişilebilirlik ayarlarına ihtiyacı vardır. Lütfen ayarlara gidip 'Vishing Analyzer' servisini aktif hale getirin.",
+    "onboardingBtnCancel": "İptal",
+    "onboardingBtnSettings": "Ayarlara Git",
+
+    "dashboardTitle": "AI Control Center",
+    "dashboardSecurityScore": "Sistem Güvenlik Skoru",
+    "dashboardProtectionActive": "Güvenlik Aktif",
+    "dashboardActionRequired": "Dikkat Gerekiyor",
+    "dashboardCriticalRisk": "Kritik Risk",
+    "dashboardScannedClean": "Taranan {count} çağrı temiz",
+    "@dashboardScannedClean": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dashboardThreatsBlockedSub": "{count} tehdit engellendi",
+    "@dashboardThreatsBlockedSub": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dashboardScannedToday": "Bugün Taranan",
+    "dashboardThreatsBlocked": "Engellenen Tehditler",
+    "dashboardRecentIncidents": "Son Olaylar",
+    "dashboardNoIncidents": "Henüz olay kaydedilmedi.",
+    "dashboardSafe": "GÜVENLİ",
+    "dashboardHighRisk": "YÜKSEK RİSK",
+    "dashboardWarning": "UYARI",
+    "dashboardListen": "Dinle",
+    "dashboardLiveAnalysis": "CANLI ANALİZ SÜRÜYOR",
+    "dashboardListeningPatterns": "Ses kalıpları dinleniyor...",
+
+    "settingsTitle": "Ayarlar",
+    "settingsAppearanceAndLanguage": "Görünüm ve Dil",
+    "settingsLanguageSelection": "Dil Seçimi / Language",
+    "settingsDarkMode": "Koyu Tema",
+    "settingsDarkModeDesc": "Göz yormayan karanlık arayüz.",
+    "settingsSecurity": "Güvenlik",
+    "settingsAppLock": "Uygulama Kilidi (PIN)",
+    "settingsPinActive": "PIN aktif. Kapatmak için dokunun.",
+    "settingsPinInactive": "PIN belirlemek için dokunun.",
+    "settingsPinRemoved": "Uygulama kilidi kaldırıldı.",
+    "settingsProtectionSettings": "Koruma Ayarları",
+    "settingsCallsToAnalyze": "Analiz Edilecek Çağrılar",
+    "settingsAnalyzeAll": "Tüm Aramaları Analiz Et",
+    "settingsAnalyzeIncoming": "Sadece Gelen Aramalar",
+    "settingsAnalyzeOutgoing": "Sadece Giden Aramalar",
+    "settingsAnalyzeUnknown": "Bilinmeyen Numaralar",
+    "settingsCallRecorder": "Çağrıları Kaydet (Call Recorder)",
+    "settingsCallRecorderDesc": "Analiz edilen sesleri cihaza (.wav) olarak kaydeder.",
+    "settingsAudioSource": "Ses Kaynağı",
+    "settingsAudioSourceDefault": "Varsayılan Mikrofon (Default)",
+    "settingsAudioSourceMic": "Mikrofon (Mic)",
+    "settingsAudioSourceCall": "Telefon Görüşmesi (Call)",
+    "settingsDataAndPrivacy": "Veri ve Gizlilik",
+    "settingsClearHistory": "Geçmişi Temizle",
+    "settingsClearHistoryDesc": "Önceki analiz kayıtları cihazınızdan tamamen silinir.",
+    "settingsClearHistoryDialogTitle": "Geçmişi Sil",
+    "settingsClearHistoryDialogContent": "Tüm çağrı analiz kayıtları silinecek. Bu işlem geri alınamaz. Emin misiniz?",
+    "settingsCancel": "İptal",
+    "settingsDelete": "Sil",
+    "settingsHistoryClearedSuccess": "Geçmiş başarıyla temizlendi. Görmek için Panel'i yenileyin.",
+    "settingsAbout": "Hakkında",
+    "settingsVersionInfo": "Sürüm Bilgisi",
+    "settingsVersionDesc": "Vishing Live Analyzer v1.0.0 (Bitirme Projesi)",
+    "settingsFilterUpdated": "Kayıt filtresi güncellendi.",
+
+    "callStreamTitle": "Vishing Live Analyzer",
+    "callStreamVoipDetected": "VoIP Çağrısı Algılandı",
+    "callStreamVoipContent": "{appName} üzerinden arama yapılıyor. Analizi başlatmak ister misiniz?",
+    "@callStreamVoipContent": {
+        "placeholders": {
+            "appName": {
+                "type": "String"
+            }
+        }
+    },
+    "callStreamStart": "Başlat",
+
+    "navDashboard": "Panel",
+    "navLiveScan": "Canlı Tarama",
+    "navSettings": "Ayarlar",
+
+    "threatChartTitle": "Tehdit Aktivitesi (7 Gün)",
+    "threatChartTooltip": "{count} Tehdit",
+    "@threatChartTooltip": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dayMon": "Pzt",
+    "dayTue": "Sal",
+    "dayWed": "Çar",
+    "dayThu": "Per",
+    "dayFri": "Cum",
+    "daySat": "Cmt",
+    "daySun": "Paz",
+
+    "riskSecurityStatus": "GÜVENLİK DURUMU",
+    "riskHighRisk": "YÜKSEK RİSK",
+    "riskMediumRisk": "ORTA RİSK",
+    "riskSafe": "GÜVENLİ",
+
+    "transcriptCenterTitle": "CANLI TRANSKRİPT MERKEZİ",
+    "transcriptConnected": "Bağlantı sağlandı. Analiz ediliyor...",
+    "transcriptWaiting": "Rutin tarama için beklemede.",
+
+    "statusSystemListening": "SİSTEM DİNLİYOR",
+    "statusWaitingForCall": "ARAMA BEKLENİYOR",
+
+    "settingsSimpleMode": "Basit Görünüm (Yaşlı Modu)",
+    "settingsSimpleModeDesc": "Büyük yazılar, sadeleştirilmiş ekranlar ve yüksek güvenlik hassasiyeti.",
+    "settingsTrustedContact": "Güvenilir Yakın Ekle",
+    "settingsTrustedContactDesc": "Tehdit durumunda otomatik uyarı gidecek kişi.",
+    "settingsTrustedName": "Yakınınızın Adı",
+    "settingsTrustedPhone": "Yakınınızın Telefonu",
+    "settingsAutoNotify": "Yakınıma Otomatik Uyarı Gönder",
+    "settingsAutoNotifyDesc": "Şüpheli aramada bu kişiye otomatik SMS uyarı mesajı simüle edilir.",
+    "settingsWarnSuspicious": "Şüpheli Aramada Uyarı Göster",
+    "settingsWarnSuspiciousDesc": "Arama analizinde risk uyarı gösterimlerini aktif tutar.",
+    "settingsSave": "Kaydet",
+    "settingsSaved": "Ayarlar başarıyla kaydedildi.",
+    "settingsAdvancedOptions": "Gelişmiş Ayarlar (Teknik)",
+    "settingsEnterPin": "Gelişmiş ayarlara erişmek için lütfen PIN doğrulayın.",
+    "settingsIncorrectPin": "Hatalı PIN! Lütfen tekrar deneyin.",
+    "settingsSetPinFirst": "Gelişmiş ayarlara erişmek için önce bir PIN kilidi belirlemeniz gerekmektedir!",
+    "settingsExpertMode": "Uzman Modu Doğrulaması",
+    "settingsSimpleModeDisabled": "Basit Görünüm devre dışı bırakıldı.",
+    "settingsSimpleModeEnabled": "Basit Görünüm aktif edildi.",
+    "advancedTitle": "Gelişmiş Teknik Ayarlar",
+    "advancedVadCalibration": "VAD Kalibrasyon Ayarları",
+    "advancedQueueNetwork": "Kuyruk & Ağ Ayarları",
+    "advancedThresholds": "Gelişmiş Tespit Eşikleri",
+    "advancedStreamConfig": "Backend Stream Yapılandırması",
+    "advancedDebugDev": "Geliştirici / Hata Ayıklama",
+    "alertFullscreenTitle": "🚨 DOLANDIRICILIK UYARISI!",
+    "alertFullscreenBody": "Telefon görüşmenizde yüksek riskli dolandırıcılık tespiti yapılmıştır. Lütfen telefonu DERHAL kapatın!",
+    "alertFullscreenClose": "Uyarıyı Kapat",
+    "alertSmsSent": "Güvenilir yakınınıza ({name}) uyarı mesajı gönderildi!",
+    "@alertSmsSent": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "alertVoiceWarning": "Dikkat, bu arama şüpheli görünüyor.",
+    "settingsProtectionStatus": "KORUMA DURUMU",
+    "settingsThreatProtection": "Tehdit Koruması",
+    "settingsThreatProtectionDesc": "Arka planda telefon aramalarını analiz eder ve korur.",
+    "settingsSecurityAid": "GÜVENLİK YARDIMI",
+    "settingsNoContactAdded": "Henüz bir yakın eklenmedi.",
+    "settingsPinRequiredDesc": "PIN doğrulaması gerektirir.",
+    "settingsOk": "Tamam",
+    "advancedRmsThreshold": "RMS Enerji Eşiği (Gürültü kapısı): {val}",
+    "@advancedRmsThreshold": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedSilenceDetection": "Sessizlik Algılama (Byte): {val} (yaklaşık {sec}sn)",
+    "@advancedSilenceDetection": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            },
+            "sec": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedMaxSpeechBuffer": "Maks Konuşma Arabelleği (Byte): {val} (yaklaşık {sec}sn)",
+    "@advancedMaxSpeechBuffer": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            },
+            "sec": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedSimulateHighRisk": "Yüksek Riskli Log Simüle Et",
+    "advancedSimulateHighRiskDesc": "Panel'de simüle edilmiş bir vishing olay logu oluşturur.",
+    "advancedSimulateSuccess": "Mock yüksek riskli log başarıyla oluşturuldu! Paneli yenileyin.",
+    "historyManualTest": "Manuel Test Araması",
+    "historySafeCall": "Güvenli standart görüşme.",
+    "historySuspiciousCall": "Şüpheli finansal veya kişisel terimler içeriyor.",
+    "historyVishingCall": "Yüksek riskli oltalama (vishing) tespit edildi.",
+    "historyBackgroundCall": "Arka Plan Çağrısı",
+    "historyBackgroundCallAnalyzed": "Otomatik arama analiz edildi.",
+    "historyBackgroundCallVishing": "Yüksek riskli vishing (oltalama) girişimi.",
+    "historyBackgroundCallSuspicious": "Şüpheli finansal kelimeler tespit edildi.",
+    "settingsStorageRetention": "Kayıtları Saklama Süresi",
+    "settingsStorageRetentionDesc": "Ses kayıtlarının otomatik silinme süresini belirler.",
+    "settingsStorageStats": "Depolama İstatistikleri",
+    "settingsTotalRecordings": "Toplam Kayıt Sayısı",
+    "settingsTotalDiskUsage": "Toplam Disk Kullanımı",
+    "settingsLastCleanup": "Son Temizlik Zamanı",
+    "settingsNeverCleaned": "Hiç temizlik yapılmadı",
+    "settingsCleanNow": "Şimdi Temizle",
+    "settingsCleanNowSuccess": "Eski kayıtlar başarıyla temizlendi.",
+    "settingsNever": "Asla (Silme)",
+    "settingsDaysCount": "{count} Gün",
+    "settingsCompatibilityCheckTitle": "Sistem Uyumluluk Testi",
+    "settingsCompatibilityRefresh": "Testi Yenile",
+    "settingsCompatibilityAccessibility": "Erişilebilirlik Servisi",
+    "settingsCompatibilityMicrophone": "Mikrofon İzni",
+    "settingsCompatibilityPhone": "Telefon İzni",
+    "settingsCompatibilityNotification": "Bildirim İzni",
+    "settingsCompatibilityBackground": "Arka Plan Servisi",
+    "pinScreenAppLock": "Uygulama Kilidi",
+    "pinScreenConfirmPin": "PIN kodunu tekrar girin",
+    "pinScreenSetNewPin": "Yeni bir PIN belirleyin",
+    "pinScreenSecurityVerification": "Güvenlik Doğrulaması",
+    "pinScreenEnterPinToContinue": "Devam etmek için PIN girin",
+    "pinScreenSecureLogin": "Güvenli Giriş",
+    "pinScreenCreatedSuccess": "PIN Başarıyla Oluşturuldu!",
+    "pinScreenMismatch": "Şifreler eşleşmiyor, tekrar deneyin.",
+    "pinScreenLocked": "Şifre 3 kez hatalı. 30 sn kilitlendi.",
+    "pinScreenIncorrectAttempts": "Hatalı Şifre! Kalan hak: {count}",
+    "pinScreenLockedOutText": "Çok fazla hatalı deneme. {seconds} sn bekleyin.",
+    "audioPlayerTitle": "Arama Kaydı",
+    "audioPlayerSubtitle": "Kayıt oynatılıyor"
+}

@@ -1,0 +1,254 @@
+{
+    "@@locale": "en",
+
+    "onboardingTitle1": "Live Protection",
+    "onboardingDesc1": "Constantly protects you in the background against voice phishing (Vishing) calls.",
+    
+    "onboardingTitle2": "System Security Score",
+    "onboardingDesc2": "The security score shows the ratio of safe calls to blocked threats. The green zone indicates you are safe.",
+    
+    "onboardingTitle3": "Continuous Analysis",
+    "onboardingDesc3": "Instantly detects and warns you about conversations containing financial pressure, credit card requests, or scam attempts.",
+    
+    "onboardingTitle4": "Important Notices",
+    "onboardingDesc4": "The app does not spy in the background. We strongly recommend turning on the SPEAKER for capturing the caller's voice. Disable Battery Optimization for uninterrupted protection.",
+    
+    "onboardingTitle5": "Permissions Required",
+    "onboardingDesc5": "We need Microphone, Phone, and Notification permissions to protect you. Your data stays entirely on your device.",
+
+    "onboardingNext": "Next",
+    "onboardingStart": "Allow & Start",
+    "onboardingPermRequired": "Accessibility Permission Required",
+    "onboardingPermDesc": "The app needs Android Accessibility settings to analyze the other party's voice. Please go to settings and enable the 'Vishing Analyzer' service.",
+    "onboardingBtnCancel": "Cancel",
+    "onboardingBtnSettings": "Go to Settings",
+
+    "dashboardTitle": "AI Control Center",
+    "dashboardSecurityScore": "System Security Score",
+    "dashboardProtectionActive": "Protection Active",
+    "dashboardActionRequired": "Action Required",
+    "dashboardCriticalRisk": "Critical Risk",
+    "dashboardScannedClean": "{count} scanned calls are clean",
+    "@dashboardScannedClean": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dashboardThreatsBlockedSub": "{count} threats blocked",
+    "@dashboardThreatsBlockedSub": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dashboardScannedToday": "Scanned Today",
+    "dashboardThreatsBlocked": "Threats Blocked",
+    "dashboardRecentIncidents": "Recent Incidents",
+    "dashboardNoIncidents": "No incidents logged.",
+    "dashboardSafe": "SAFE",
+    "dashboardHighRisk": "HIGH RISK",
+    "dashboardWarning": "WARNING",
+    "dashboardListen": "Listen",
+    "dashboardLiveAnalysis": "LIVE ANALYSIS IN PROGRESS",
+    "dashboardListeningPatterns": "Listening for voice patterns...",
+
+    "settingsTitle": "Settings",
+    "settingsAppearanceAndLanguage": "Appearance & Language",
+    "settingsLanguageSelection": "Language Selection",
+    "settingsDarkMode": "Dark Mode",
+    "settingsDarkModeDesc": "Eye-friendly dark interface.",
+    "settingsSecurity": "Security",
+    "settingsAppLock": "App Lock (PIN)",
+    "settingsPinActive": "PIN active. Tap to disable.",
+    "settingsPinInactive": "Tap to set a PIN.",
+    "settingsPinRemoved": "App lock disabled.",
+    "settingsProtectionSettings": "Protection Settings",
+    "settingsCallsToAnalyze": "Calls to Analyze",
+    "settingsAnalyzeAll": "Analyze All Calls",
+    "settingsAnalyzeIncoming": "Incoming Calls Only",
+    "settingsAnalyzeOutgoing": "Outgoing Calls Only",
+    "settingsAnalyzeUnknown": "Unknown Numbers Only",
+    "settingsCallRecorder": "Record Calls",
+    "settingsCallRecorderDesc": "Saves analyzed audio to the device as (.wav).",
+    "settingsAudioSource": "Audio Source",
+    "settingsAudioSourceDefault": "Default Microphone",
+    "settingsAudioSourceMic": "Microphone (Mic)",
+    "settingsAudioSourceCall": "Voice Call (Call)",
+    "settingsDataAndPrivacy": "Data & Privacy",
+    "settingsClearHistory": "Clear History",
+    "settingsClearHistoryDesc": "All previous analysis records will be permanently deleted.",
+    "settingsClearHistoryDialogTitle": "Clear History",
+    "settingsClearHistoryDialogContent": "All call analysis records will be deleted. This cannot be undone. Are you sure?",
+    "settingsCancel": "Cancel",
+    "settingsDelete": "Delete",
+    "settingsHistoryClearedSuccess": "History successfully cleared. Refresh the Dashboard to see changes.",
+    "settingsAbout": "About",
+    "settingsVersionInfo": "Version Information",
+    "settingsVersionDesc": "Vishing Live Analyzer v1.0.0 (Graduation Project)",
+    "settingsFilterUpdated": "Recording filter updated.",
+
+    "callStreamTitle": "Vishing Live Analyzer",
+    "callStreamVoipDetected": "VoIP Call Detected",
+    "callStreamVoipContent": "An incoming call via {appName} is detected. Do you want to start analysis?",
+    "@callStreamVoipContent": {
+        "placeholders": {
+            "appName": {
+                "type": "String"
+            }
+        }
+    },
+    "callStreamStart": "Start",
+
+    "navDashboard": "Dashboard",
+    "navLiveScan": "Live Scan",
+    "navSettings": "Settings",
+
+    "threatChartTitle": "Threat Activity (7 Days)",
+    "threatChartTooltip": "{count} Threats",
+    "@threatChartTooltip": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
+    "dayMon": "Mon",
+    "dayTue": "Tue",
+    "dayWed": "Wed",
+    "dayThu": "Thu",
+    "dayFri": "Fri",
+    "daySat": "Sat",
+    "daySun": "Sun",
+
+    "riskSecurityStatus": "SECURITY STATUS",
+    "riskHighRisk": "HIGH RISK",
+    "riskMediumRisk": "MEDIUM RISK",
+    "riskSafe": "SAFE",
+
+    "transcriptCenterTitle": "LIVE TRANSCRIPT CENTER",
+    "transcriptConnected": "Connected. Analyzing...",
+    "transcriptWaiting": "Standing by for routine scan.",
+
+    "statusSystemListening": "SYSTEM LISTENING",
+    "statusWaitingForCall": "WAITING FOR CALL",
+
+    "settingsSimpleMode": "Simple Mode (Elder Mode)",
+    "settingsSimpleModeDesc": "Larger fonts, simplified screens, and higher security sensitivity.",
+    "settingsTrustedContact": "Add Trusted Contact",
+    "settingsTrustedContactDesc": "The person who will receive an automatic alert in case of threats.",
+    "settingsTrustedName": "Contact's Name",
+    "settingsTrustedPhone": "Contact's Phone",
+    "settingsAutoNotify": "Automatically Warn Trusted Contact",
+    "settingsAutoNotifyDesc": "Automatically simulates an SMS warning message to this person during suspicious calls.",
+    "settingsWarnSuspicious": "Show Warning on Suspicious Call",
+    "settingsWarnSuspiciousDesc": "Keeps risk warnings visible during live call analysis.",
+    "settingsSave": "Save Settings",
+    "settingsSaved": "Settings saved successfully.",
+    "settingsAdvancedOptions": "Advanced Settings (Technical)",
+    "settingsEnterPin": "Please verify your PIN to access advanced settings.",
+    "settingsIncorrectPin": "Incorrect PIN! Please try again.",
+    "settingsSetPinFirst": "You must set an App Lock PIN first in Settings to access advanced settings!",
+    "settingsExpertMode": "Expert Mode Verification",
+    "settingsSimpleModeDisabled": "Simple Mode disabled.",
+    "settingsSimpleModeEnabled": "Simple Mode enabled.",
+    "advancedTitle": "Advanced Technical Settings",
+    "advancedVadCalibration": "VAD Calibration Settings",
+    "advancedQueueNetwork": "Queue & Network Settings",
+    "advancedThresholds": "Advanced Detection Thresholds",
+    "advancedStreamConfig": "Backend Stream Configuration",
+    "advancedDebugDev": "Developer / Debug Settings",
+    "alertFullscreenTitle": "🚨 SCAM WARNING DETECTED!",
+    "alertFullscreenBody": "High-risk fraudulent activity (vishing) has been detected on this call. Please HANG UP the phone IMMEDIATELY!",
+    "alertFullscreenClose": "Dismiss Warning",
+    "alertSmsSent": "Warning message sent to your trusted contact ({name})!",
+    "@alertSmsSent": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "alertVoiceWarning": "Warning, this call looks suspicious.",
+    "settingsProtectionStatus": "PROTECTION STATUS",
+    "settingsThreatProtection": "Threat Protection",
+    "settingsThreatProtectionDesc": "Analyzes and protects phone calls in the background.",
+    "settingsSecurityAid": "SECURITY AID",
+    "settingsNoContactAdded": "No contact added yet.",
+    "settingsPinRequiredDesc": "Requires PIN verification.",
+    "settingsOk": "OK",
+    "advancedRmsThreshold": "RMS Energy Threshold (Noise gate): {val}",
+    "@advancedRmsThreshold": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedSilenceDetection": "Silence Detection (Bytes): {val} (approx. {sec}s)",
+    "@advancedSilenceDetection": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            },
+            "sec": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedMaxSpeechBuffer": "Max Speech Buffer (Bytes): {val} (approx. {sec}s)",
+    "@advancedMaxSpeechBuffer": {
+        "placeholders": {
+            "val": {
+                "type": "String"
+            },
+            "sec": {
+                "type": "String"
+            }
+        }
+    },
+    "advancedSimulateHighRisk": "Simulate High-Risk Log Entry",
+    "advancedSimulateHighRiskDesc": "Creates a mock high-risk vishing incident log on Dashboard.",
+    "advancedSimulateSuccess": "Mock high-risk log created successfully! Refresh dashboard.",
+    "historyManualTest": "Manual Test Call",
+    "historySafeCall": "Safe standard call.",
+    "historySuspiciousCall": "Contains suspicious financial or personal terms.",
+    "historyVishingCall": "High-risk voice phishing (vishing) detected.",
+    "historyBackgroundCall": "Background Call",
+    "historyBackgroundCallAnalyzed": "Automatic call analyzed.",
+    "historyBackgroundCallVishing": "High-risk vishing (phishing) attempt.",
+    "historyBackgroundCallSuspicious": "Suspicious financial words detected.",
+    "settingsStorageRetention": "Recording Retention Period",
+    "settingsStorageRetentionDesc": "Determines when audio recordings are automatically deleted.",
+    "settingsStorageStats": "Storage Statistics",
+    "settingsTotalRecordings": "Total Recordings",
+    "settingsTotalDiskUsage": "Total Disk Usage",
+    "settingsLastCleanup": "Last Cleanup Time",
+    "settingsNeverCleaned": "Never cleaned",
+    "settingsCleanNow": "Clean Up Now",
+    "settingsCleanNowSuccess": "Old recordings cleaned up successfully.",
+    "settingsNever": "Never (Keep)",
+    "settingsDaysCount": "{count} Days",
+    "settingsCompatibilityCheckTitle": "System Compatibility Test",
+    "settingsCompatibilityRefresh": "Refresh Test",
+    "settingsCompatibilityAccessibility": "Accessibility Service",
+    "settingsCompatibilityMicrophone": "Microphone Permission",
+    "settingsCompatibilityPhone": "Phone Permission",
+    "settingsCompatibilityNotification": "Notification Permission",
+    "settingsCompatibilityBackground": "Background Service",
+    "pinScreenAppLock": "App Lock",
+    "pinScreenConfirmPin": "Confirm your PIN",
+    "pinScreenSetNewPin": "Set a new PIN",
+    "pinScreenSecurityVerification": "Security Verification",
+    "pinScreenEnterPinToContinue": "Enter PIN to continue",
+    "pinScreenSecureLogin": "Secure Login",
+    "pinScreenCreatedSuccess": "PIN Created Successfully!",
+    "pinScreenMismatch": "PINs do not match, try again.",
+    "pinScreenLocked": "Incorrect PIN 3 times. Locked for 30s.",
+    "pinScreenIncorrectAttempts": "Incorrect PIN! Remaining attempts: {count}",
+    "pinScreenLockedOutText": "Too many failed attempts. Wait {seconds}s.",
+    "audioPlayerTitle": "Call Recording",
+    "audioPlayerSubtitle": "Session playback"
+}

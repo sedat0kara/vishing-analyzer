@@ -1,0 +1,14 @@
+{
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "venvPath": "../../vishing-backend2",
+  "venv": "venv",
+  "include": [
+    "app",
+    "main.py"
+  ],
+  "extraPaths": [
+    ".",
+    "../../vishing-backend2/venv/Lib/site-packages"
+  ]
+}

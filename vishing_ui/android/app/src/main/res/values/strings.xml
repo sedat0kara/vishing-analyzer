@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Vishing Analyzer aramalardaki dolandırıcılık teşebbüslerini tespit etmek ve analiz edebilmek için karşı tarafın sesini kaydedebilmek amacıyla Erişilebilirlik iznine ihtiyaç duyar.</string>
+</resources>
