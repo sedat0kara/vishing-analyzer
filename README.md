@@ -2,7 +2,7 @@
 
 Real-time AI-powered **phone scam (vishing) detection and protection system** featuring a **FastAPI + WebSocket backend** and a **Flutter + Android Kotlin mobile client**.
 
-Built by **Sedat Karatas**.
+Built by **Sedat Kara**.
 
 > **Privacy & Responsible Use:** This project is intended strictly for user-consented call protection and defensive security research. Real API keys, `.env` files, APK builds, and Android signing keystores are intentionally excluded from this repository.
 
